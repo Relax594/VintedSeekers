@@ -62,14 +62,15 @@ All inside the same interface, no switching back and forth
 
 ### 📁 **Private Channel Setup**  
 Each channel supports:
-- 🔗 Up to 8 search links  
+- 🔗 Up to 12 search links  
 - 🔑 Unlimited keyword filters  
 - 🛑 Link-specific blacklists  
 - 🎯 Sniper toggle per channel  
 
 Plans include:
-- Solo: Up to **4 channels**  
-- Friends & Family: Up to **50 channels**
+- Solo: Up to **6 channels**
+- Solo Plus: Up to **8 channels**  
+- Friends & Family: Up to **150 channels**
 
 ---
 
@@ -111,7 +112,7 @@ Use code **`SAVE10`** to get **10% OFF** your subscription!
 ## ❓ FAQ – Vinted Autobuy, Sniper & More
 
 ### 📌 What’s the delay on detection?  
-Average delay is **~2.5 seconds**. One of the fastest Vinted bots available.
+Average delay is **~1.5 seconds**. One of the fastest Vinted bots available.
 
 ### 📌 Can I set my Vinted location manually?  
 No need — your **location is automatically detected** from your Vinted link (.de, .fr, etc.)
